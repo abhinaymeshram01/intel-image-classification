@@ -281,9 +281,7 @@ intel-image-classification/
 ├── models/
 │   └── intel_cnn_v2.keras
 │
-├── .dockerignore
 ├── .gitignore
-├── Dockerfile
 ├── README.md
 └── requirements.txt
 ```
@@ -336,7 +334,7 @@ intel-image-classification/
 ## 1. Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/abhinaymeshram01/intel-image-classification.git
 ```
 
 Navigate into the project:
