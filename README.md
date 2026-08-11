@@ -294,8 +294,6 @@ intel-image-classification/
 | `app/model.py` | Model loading and prediction logic |
 | `models/intel_cnn_v2.keras` | Trained CNN model |
 | `requirements.txt` | Python dependencies |
-| `Dockerfile` | Docker image configuration |
-| `.dockerignore` | Files excluded from Docker build context |
 | `.gitignore` | Files excluded from Git |
 | `README.md` | Project documentation |
 
